@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Speed to Text</title>
+  <link rel="stylesheet" href="/web/styles.css" />
+</head>
+<body>
+  <main class="container">
+    <h1>Speed to Text</h1>
+
+    <section class="card">
+      <input id="fileInput" type="file" accept="audio/*,video/*" />
+      <button id="uploadBtn">Upload & Transcribe</button>
+      <p id="status">Chưa có job</p>
+    </section>
+
+    <section class="card">
+      <audio id="audioPlayer" controls></audio>
+    </section>
+
+    <section class="card">
+      <h2>Transcript</h2>
+      <div id="segments" class="segments"></div>
+    </section>
+  </main>
+
+  <script src="/web/app.js"></script>
+</body>
+</html>

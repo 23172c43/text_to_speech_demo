@@ -1,0 +1,44 @@
+{
+  "language": "vi",
+  "duration": 6.1226875,
+  "text": "Xin chào, tôi tên là Kiên",
+  "segments": [
+    {
+      "start": 0.72,
+      "end": 5.26,
+      "text": "Xin chào, tôi tên là Kiên",
+      "words": [
+        {
+          "word": " Xin",
+          "start": 0.72,
+          "end": 1.26
+        },
+        {
+          "word": " chào,",
+          "start": 1.26,
+          "end": 1.9
+        },
+        {
+          "word": " tôi",
+          "start": 2.74,
+          "end": 3.12
+        },
+        {
+          "word": " tên",
+          "start": 3.12,
+          "end": 3.5
+        },
+        {
+          "word": " là",
+          "start": 3.5,
+          "end": 3.88
+        },
+        {
+          "word": " Kiên",
+          "start": 3.88,
+          "end": 5.26
+        }
+      ]
+    }
+  ]
+}
